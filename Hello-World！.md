@@ -22,4 +22,4 @@ Sure, I understand. But I made the decision that I think it's the best in the lo
 <h3>Where do you want to work next?</h3>
 For my next job, I'm looking for a company I can stay with for at least three to five years, a company that's small or middle-sized, with a start-up culture. I will keep coding, and hopefully, to become good enough to contribute to the open-source community. I will keep grinding, and hopefully, to have something to teach to junior programmers. I want to move to Japan, work and live there, challenge myself to be different, to be comfortable being uncomfortable. 
 
-<h4>The above are all hypothetical questions. If there are other issues you want to discuss, feel free to send me emails, or ask me during interviews.</h4>
+<h4>The above are all hypothetical questions. If there are other issues you want to discuss, feel free to send me an email, or ask me during our job interview.</h4>
