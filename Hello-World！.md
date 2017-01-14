@@ -20,9 +20,3 @@ I moved back to live with my parents in Kunming in July, and started to go to th
 Sure, I understand. But I made the decision that I think it's the best in the long-term. If I jump into my next job simply because I need to jump, how long would it last? It would be irresponsible to switch job when I'm not in my best condition, that I can contribute and actively participate on a daily basis. 3 years is special for programmers, no one is asking for someone with exactly 4 years of experiences. It was a rational, minimum-cost decision.
 
 For my next job, I'm looking for a company I can stay with for at least five years, a company that's small or middle-sized, with start-up culture. Being a cog in a system doesn't work for me. I will keep coding, and hopefully become good enough to contribute to the open-source community. 
-
-[check out my book recommendations]()
-
-[check out my recovery exercise routine]()
-
-[check out my TEE course notes]()
